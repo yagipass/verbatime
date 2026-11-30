@@ -9,7 +9,7 @@
   <packaging>jar</packaging>
 
   <name>verbatime-example-helidon-se</name>
-  <description>Helidon SE 4 WebServer (virtual threads) serving the workload</description>
+  <description>Helidon SE 27 WebServer (virtual threads) serving the workload</description>
 
   <properties>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
