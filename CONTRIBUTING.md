@@ -127,6 +127,10 @@ The jars, `install-cli.sh` and the `vbtm` binaries get build provenance attestat
 the agent's deployment by hand in the
 [Central Portal](https://central.sonatype.com/publishing/deployments).
 
+To publish the docs site without a release, such as after a fix to `docs/content` alone, run
+`gh workflow run docs-deploy.yml --ref main`. It deploys the docs on `main`, so check first that
+they describe no behavior that is not released yet.
+
 This needs the "Allow GitHub Actions to create and approve pull requests" setting, which
 `.github/infra.yml` turns on, and these secrets:
 

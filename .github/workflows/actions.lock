@@ -8,6 +8,10 @@ workflows:
         - 'actions/checkout@v7.0.1'
         - 'cachix/cachix-action@v17'
         - 'cachix/install-nix-action@v32.1.0'
+    '.github/workflows/docs-deploy.yml':
+        - 'actions/checkout@v7.0.1'
+        - 'cachix/cachix-action@v17'
+        - 'cachix/install-nix-action@v32.1.0'
     '.github/workflows/examples-cleanup.yml':
         - 'actions/checkout@v7.0.1'
     '.github/workflows/examples.yml':
