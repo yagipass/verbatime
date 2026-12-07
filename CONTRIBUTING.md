@@ -142,7 +142,7 @@ This needs the "Allow GitHub Actions to create and approve pull requests" settin
   `MAVEN_CENTRAL_TOKEN_PASSWORD` (a Central Portal user token), and `MAVEN_GPG_PRIVATE_KEY` and
   `MAVEN_GPG_PASSPHRASE` (the ASCII-armored signing key and its passphrase).
 - in the environment `Cloudflare`: `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`.
-- in the repository: `HOMEBREW_TAP_TOKEN`, a token that can push to the tap.
+- in the environment `Homebrew`: `HOMEBREW_TAP_TOKEN`, a token that can push to the tap.
 
 ## Repository settings
 
