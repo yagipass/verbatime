@@ -82,6 +82,10 @@ nights before found. When it finds an input, the run fails and the input is atta
   nix run .#nix-update -- --flake vbtm --version skip
   ```
 
+- pnpm in nixpkgs lags behind, so `nix/pnpm.nix` installs the official release binaries for the
+  docs shell. To change the version, edit `version` in `nix/pnpm.nix` and replace each hash with
+  the one `nix store prefetch-file https://github.com/pnpm/pnpm/releases/download/v<version>/pnpm-<asset>.tar.gz`
+  prints.
 - After adding or updating an action in a workflow, run `gh actions-lock`.
 - Commit messages follow [Conventional Commits](https://www.conventionalcommits.org/), checked by
   the `commit-msg` hook.
