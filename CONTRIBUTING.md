@@ -83,9 +83,9 @@ nights before found. When it finds an input, the run fails and the input is atta
   ```
 
 - pnpm in nixpkgs lags behind, so `nix/pnpm.nix` installs the official release binaries for the
-  docs shell. To change the version, edit `version` in `nix/pnpm.nix` and replace each hash with
-  the one `nix store prefetch-file https://github.com/pnpm/pnpm/releases/download/v<version>/pnpm-<asset>.tar.gz`
-  prints.
+  docs shell. Every Monday, `pnpm.yml` opens a pull request that moves it to the newest release
+  that is 7 days old. To move to another version now, run
+  `gh workflow run pnpm.yml --ref main -f version=<version>`.
 - After adding or updating an action in a workflow, run `gh actions-lock`.
 - Commit messages follow [Conventional Commits](https://www.conventionalcommits.org/), checked by
   the `commit-msg` hook.
@@ -156,4 +156,8 @@ merge. Applying needs admin access to the repository.
 deployment branch patterns removed from it. Renaming a job in `ci.yml` also needs the same change
 under `required_status_checks`, or pull requests cannot merge.
 
-Secrets are not managed by gh-infra. Change them in the repository settings on GitHub.
+Secrets are not managed by gh-infra. Change them in the repository settings on GitHub. The
+`Update` environment needs the secrets `UPDATE_APP_CLIENT_ID` and `UPDATE_APP_PRIVATE_KEY`, the
+client ID and a private key of a GitHub App installed on the repository with read and write access
+to contents and pull requests. `pnpm.yml` opens its pull requests as that App, so that CI runs on
+them.
