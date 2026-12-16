@@ -37,7 +37,7 @@
     <dependency>
       <groupId>org.eclipse.platform</groupId>
       <artifactId>org.eclipse.swt.cocoa.macosx.aarch64</artifactId>
-      <version>3.135.0</version>
+      <version>3.136.0</version>
       <scope>provided</scope>
       <exclusions>
         <exclusion>
@@ -49,7 +49,7 @@
     <dependency>
       <groupId>org.eclipse.platform</groupId>
       <artifactId>org.eclipse.ui.workbench</artifactId>
-      <version>3.140.0</version>
+      <version>3.141.0</version>
       <scope>provided</scope>
       <exclusions>
         <exclusion>
@@ -61,7 +61,7 @@
     <dependency>
       <groupId>org.eclipse.platform</groupId>
       <artifactId>org.eclipse.jface</artifactId>
-      <version>3.40.0</version>
+      <version>3.41.0</version>
       <scope>provided</scope>
       <exclusions>
         <exclusion>
@@ -73,7 +73,7 @@
     <dependency>
       <groupId>org.eclipse.platform</groupId>
       <artifactId>org.eclipse.core.commands</artifactId>
-      <version>3.13.0</version>
+      <version>3.13.100</version>
       <scope>provided</scope>
       <exclusions>
         <exclusion>
@@ -97,7 +97,7 @@
     <dependency>
       <groupId>org.eclipse.platform</groupId>
       <artifactId>org.eclipse.equinox.common</artifactId>
-      <version>3.21.0</version>
+      <version>3.21.100</version>
       <scope>provided</scope>
       <exclusions>
         <exclusion>
@@ -109,7 +109,7 @@
     <dependency>
       <groupId>org.eclipse.platform</groupId>
       <artifactId>org.eclipse.equinox.registry</artifactId>
-      <version>3.12.600</version>
+      <version>3.12.700</version>
       <scope>provided</scope>
       <exclusions>
         <exclusion>
@@ -121,7 +121,7 @@
     <dependency>
       <groupId>org.eclipse.platform</groupId>
       <artifactId>org.eclipse.equinox.preferences</artifactId>
-      <version>3.12.100</version>
+      <version>3.12.200</version>
       <scope>provided</scope>
       <exclusions>
         <exclusion>
@@ -145,7 +145,7 @@
     <dependency>
       <groupId>org.eclipse.platform</groupId>
       <artifactId>org.eclipse.core.runtime</artifactId>
-      <version>3.35.0</version>
+      <version>3.35.100</version>
       <scope>provided</scope>
       <exclusions>
         <exclusion>
