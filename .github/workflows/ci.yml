@@ -29,7 +29,7 @@ jobs:
           persist-credentials: false
           fetch-depth: 0
       - uses: cachix/install-nix-action@v32.1.0
-      - uses: cachix/cachix-action@v17
+      - uses: cachix/cachix-action@v18
         with:
           name: verbatime
       - run: nix flake check -L
@@ -52,7 +52,7 @@ jobs:
         with:
           persist-credentials: false
       - uses: cachix/install-nix-action@v32.1.0
-      - uses: cachix/cachix-action@v17
+      - uses: cachix/cachix-action@v18
         with:
           name: verbatime
       - uses: actions/cache@v6.1.0
@@ -70,7 +70,7 @@ jobs:
         with:
           persist-credentials: false
       - uses: cachix/install-nix-action@v32.1.0
-      - uses: cachix/cachix-action@v17
+      - uses: cachix/cachix-action@v18
         with:
           name: verbatime
       - uses: actions/cache@v6.1.0
@@ -88,7 +88,7 @@ jobs:
         with:
           persist-credentials: false
       - uses: cachix/install-nix-action@v32.1.0
-      - uses: cachix/cachix-action@v17
+      - uses: cachix/cachix-action@v18
         with:
           name: verbatime
       - uses: actions/cache@v6.1.0
@@ -106,7 +106,7 @@ jobs:
         with:
           persist-credentials: false
       - uses: cachix/install-nix-action@v32.1.0
-      - uses: cachix/cachix-action@v17
+      - uses: cachix/cachix-action@v18
         with:
           name: verbatime
       - run: nix develop .#docs --command sh -c 'cd docs && pnpm install --frozen-lockfile && pnpm run build && pnpm exec wrangler deploy --dry-run'
