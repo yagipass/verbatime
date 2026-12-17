@@ -26,7 +26,7 @@ let
         ../modules/cli/src/main
       ];
     };
-    mvnHash = "sha256-l1bSy1Z3Kfccc2Xe6pDszaCZ+ySC8JzEaQLU/RDK9Kc=";
+    mvnHash = "sha256-+pLWS4Nb7D42J0iWccExBt8xW8HJ6l0baf/1twTBxz8=";
     mvnParameters = "-pl modules/cli -am";
     doCheck = false;
     installPhase = ''
