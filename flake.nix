@@ -94,14 +94,6 @@
             quiet = true;
           };
 
-          mvnd =
-            if pkgs.stdenv.hostPlatform.isDarwin then
-              pkgs.mvnd.overrideAttrs (old: {
-                buildInputs = (old.buildInputs or [ ]) ++ [ pkgs.graalvmPackages.graalvm-ce ];
-              })
-            else
-              pkgs.mvnd;
-
           pnpm = pkgs.callPackage ./nix/pnpm.nix { };
 
           mkJavaShell =
@@ -110,7 +102,7 @@
               packages = [
                 jdk
                 (pkgs.maven.override { jdk_headless = jdk; })
-                mvnd
+                pkgs.mvnd
                 inputs'.ajmx.packages.ajmx
               ]
               ++ config.pre-commit.settings.enabledPackages;
