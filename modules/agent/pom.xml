@@ -588,7 +588,7 @@
                     <artifactItem><groupId>com.ibm.icu</groupId><artifactId>icu4j</artifactId><version>79.1</version></artifactItem>
                     <artifactItem><groupId>org.bouncycastle</groupId><artifactId>bcprov-jdk18on</artifactId><version>1.87</version></artifactItem>
                     <artifactItem><groupId>net.sf.saxon</groupId><artifactId>Saxon-HE</artifactId><version>13.1</version></artifactItem>
-                    <artifactItem><groupId>org.apache.poi</groupId><artifactId>poi-ooxml-lite</artifactId><version>6.0.0</version></artifactItem>
+                    <artifactItem><groupId>org.apache.poi</groupId><artifactId>poi-ooxml-lite</artifactId><version>6.0.1</version></artifactItem>
                     <artifactItem><groupId>org.apache.xmlbeans</groupId><artifactId>xmlbeans</artifactId><version>5.4.1</version></artifactItem>
                     <artifactItem><groupId>com.google.protobuf</groupId><artifactId>protobuf-java</artifactId><version>4.37.0</version></artifactItem>
                     <artifactItem><groupId>com.github.ben-manes.caffeine</groupId><artifactId>caffeine</artifactId><version>3.3.1</version></artifactItem>
