@@ -249,15 +249,14 @@ final class CorpusVerifier {
       Throwable eo = link(original, binary);
       Throwable ex = link(transformed, binary);
       Outcome o = outcomes.get(internal);
-      if (o == Outcome.TRANSFORMED) {
-        r.transformed++;
-      } else if (o == Outcome.REFUSED) {
-        r.refused++;
-        r.refusals.put(binary, log.reason(internal));
-      } else if (o == Outcome.ID_LIMIT) {
-        r.idLimit++;
-      } else {
-        r.unchanged++;
+      switch (o) {
+        case TRANSFORMED -> r.transformed++;
+        case REFUSED -> {
+          r.refused++;
+          r.refusals.put(binary, log.reason(internal));
+        }
+        case ID_LIMIT -> r.idLimit++;
+        case null, default -> r.unchanged++;
       }
       if (eo == null && ex == null) {
         r.linked++;

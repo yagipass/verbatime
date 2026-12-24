@@ -59,7 +59,7 @@ public record SelectedCall(
           new Ancestor(
               ts.longValue(), dur.longValue(), selectedDepth - (n - j), (int) nm.doubleValue()));
     }
-    return out;
+    return List.copyOf(out);
   }
 
   SelectedCall withSubtree(SubtreeAggregate a) {
