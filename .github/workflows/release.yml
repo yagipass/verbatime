@@ -41,7 +41,7 @@ jobs:
           echo "superseded=$superseded" | tee -a "$GITHUB_OUTPUT"
       - id: tagpr
         if: steps.queue.outputs.superseded != 'true'
-        uses: Songmu/tagpr@v1.22.0
+        uses: Songmu/tagpr@v1.22.1
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
