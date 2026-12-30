@@ -1,6 +1,6 @@
 services:
   kafka:
-    image: apache/kafka:4.3.1
+    image: apache/kafka:4.4.0@sha256:833b867a9585a141da455dc2b57431c65cbccb27f11c91f694444cca9f777e0f
     environment:
       KAFKA_NODE_ID: 1
       KAFKA_PROCESS_ROLES: broker,controller
@@ -12,6 +12,8 @@ services:
       KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
       KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR: 1
       KAFKA_TRANSACTION_STATE_LOG_MIN_ISR: 1
+      # Java4Shell (CVE-2026-114938): the image's JDK 25.0.4.1 has no fix yet
+      KAFKA_OPTS: -XX:-UseBASE64Intrinsics
     healthcheck:
       test: ["CMD-SHELL", "/opt/kafka/bin/kafka-broker-api-versions.sh --bootstrap-server localhost:9092 >/dev/null 2>&1"]
       interval: 10s
@@ -46,7 +48,7 @@ services:
       start_period: 90s
 
   load:
-    image: ghcr.io/hatoo/oha:1.17
+    image: ghcr.io/hatoo/oha:1.17@sha256:9e8cd7468794d692acda410de42738aa1d2fa0268a5c56d1d58581874ee2b0eb
     profiles: [load]
     depends_on:
       app:
