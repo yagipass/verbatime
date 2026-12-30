@@ -36,11 +36,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797737907,
-        "narHash": "sha256-Ev2O+Kt7p4DHtfto/U10WEBl4OjIYg40keIGbyHAXBs=",
+        "lastModified": 1798003380,
+        "narHash": "sha256-n8XUXrUXw8AYh8dCB19fSjyE3yH5av3AO4RD05I4eA4=",
         "owner": "yagipass",
         "repo": "ajmx",
-        "rev": "eea5e45f0531dc181c1388d3fa4d3a69d7a795b2",
+        "rev": "0fc2dba3dee447fea0f90614c9c14f815a3b9964",
         "type": "github"
       },
       "original": {
