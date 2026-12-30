@@ -24,7 +24,7 @@ services:
       start_period: 90s
 
   load:
-    image: fullstorydev/grpcurl:v1.9.3-alpine
+    image: fullstorydev/grpcurl:v1.9.3-alpine@sha256:4614424ed58e9b9837c48b6b8eadb9ef40491d5af3499bcc8b378e9c64a9e4a9
     profiles: [load]
     depends_on:
       app:

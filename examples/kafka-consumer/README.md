@@ -1,6 +1,6 @@
 # kafka-consumer
 
-Spring Boot 4.1 with `spring-boot-starter-kafka` against a single-node Kafka 4.3 broker in KRaft
+Spring Boot 4.1 with `spring-boot-starter-kafka` against a single-node Kafka 4.4 broker in KRaft
 mode, packaged as a fat jar and run with `java -jar`. `POST /orders` publishes a message, and a
 `@KafkaListener` consumes it and runs the workload. The unit of work here is one consumed record,
 not an HTTP request: the request only enqueues.

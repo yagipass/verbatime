@@ -18,9 +18,9 @@ shutdown are the same for every example and are described once in
 last one runs 30 seconds of calls in a loop.
 
 ```sh
-docker run --rm --network host fullstorydev/grpcurl:v1.9.3-alpine -plaintext localhost:8080 list
-docker run --rm --network host fullstorydev/grpcurl:v1.9.3-alpine -plaintext \
-    -d '{"sku":"widget","qty":3}' localhost:8080 verbatime.Orders/PlaceOrder
+docker compose run --rm --entrypoint grpcurl load -plaintext app:8080 list
+docker compose run --rm --entrypoint grpcurl load -plaintext \
+    -d '{"sku":"widget","qty":3}' app:8080 verbatime.Orders/PlaceOrder
 docker compose --profile load run --rm load
 ```
 

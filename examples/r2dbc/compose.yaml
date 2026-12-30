@@ -1,6 +1,6 @@
 services:
   db:
-    image: postgres:19
+    image: postgres:19@sha256:a3b48114862b375a73475637947e96ac529f8833eb805f85e9b3c7257e5f03e8
     environment:
       POSTGRES_USER: app
       POSTGRES_PASSWORD: app
@@ -39,7 +39,7 @@ services:
       start_period: 90s
 
   load:
-    image: ghcr.io/hatoo/oha:1.17
+    image: ghcr.io/hatoo/oha:1.17@sha256:9e8cd7468794d692acda410de42738aa1d2fa0268a5c56d1d58581874ee2b0eb
     profiles: [load]
     depends_on:
       app:
