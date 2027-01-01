@@ -1,5 +1,38 @@
 # Changelog
 
+## [v0.8.5](https://github.com/yagipass/verbatime/compare/v0.8.4...v0.8.5) - 2027-01-01
+
+### Examples
+- build(deps): bump quarkus.platform.version from 4.0.2 to 4.0.2.1 in /examples by @dependabot[bot] in https://github.com/yagipass/verbatime/pull/535
+- build(deps): bump ktor.version from 3.6.2 to 3.6.3 in /examples by @dependabot[bot] in https://github.com/yagipass/verbatime/pull/540
+- build(deps): bump io.micronaut.platform:micronaut-parent from 5.2.10 to 5.2.11 in /examples by @dependabot[bot] in https://github.com/yagipass/verbatime/pull/542
+- build(deps): bump com.google.protobuf:protobuf-java from 4.37.0 to 4.37.1 in /examples by @dependabot[bot] in https://github.com/yagipass/verbatime/pull/544
+- build(deps): bump org.springframework.boot:spring-boot-starter-parent from 4.2.0 to 4.2.1 in /examples in the spring group by @dependabot[bot] in https://github.com/yagipass/verbatime/pull/533
+### Maintenance
+- build(deps): bump pnpm from 12.29.0 to 12.30.1 by @yagipass-dependencies-updater[bot] in https://github.com/yagipass/verbatime/pull/527
+- build(deps): run examples on JDK 27 by @yagipass in https://github.com/yagipass/verbatime/pull/530
+- build(deps): pin container images by digest by @yagipass in https://github.com/yagipass/verbatime/pull/531
+- build(nix): bump nixpkgs for Node.js 26.15.1 by @yagipass in https://github.com/yagipass/verbatime/pull/532
+### Dependencies
+- build(deps-dev): bump the logback group with 2 updates by @dependabot[bot] in https://github.com/yagipass/verbatime/pull/537
+- build(deps-dev): bump the micrometer group with 2 updates by @dependabot[bot] in https://github.com/yagipass/verbatime/pull/539
+- build(deps-dev): bump the spring-boot group with 2 updates by @dependabot[bot] in https://github.com/yagipass/verbatime/pull/543
+- build(deps-dev): bump org.clojure:spec.alpha from 0.6.249 to 0.6.267 by @dependabot[bot] in https://github.com/yagipass/verbatime/pull/547
+- build(deps-dev): bump org.apache.groovy:groovy from 6.0.1 to 6.0.2 by @dependabot[bot] in https://github.com/yagipass/verbatime/pull/548
+- build(deps-dev): bump com.h2database:h2 from 2.5.252 to 2.6.260 by @dependabot[bot] in https://github.com/yagipass/verbatime/pull/549
+- build(deps-dev): bump com.google.protobuf:protobuf-java from 4.37.0 to 4.37.1 by @dependabot[bot] in https://github.com/yagipass/verbatime/pull/552
+- build(deps-dev): bump org.scala-sbt:compiler-interface from 2.1.2 to 2.1.3 by @dependabot[bot] in https://github.com/yagipass/verbatime/pull/554
+- build(deps): bump ajmx from `eea5e45` to `0fc2dba` in the flake-inputs group by @dependabot[bot] in https://github.com/yagipass/verbatime/pull/534
+- build(deps): bump the actions group with 2 updates by @dependabot[bot] in https://github.com/yagipass/verbatime/pull/545
+- build(deps-dev): bump @ox-content/vite-plugin from 3.15.0 to 3.16.2 in /docs by @dependabot[bot] in https://github.com/yagipass/verbatime/pull/536
+- build(deps-dev): bump wrangler from 4.175.0 to 4.177.0 in /docs by @dependabot[bot] in https://github.com/yagipass/verbatime/pull/538
+- build(deps-dev): bump the spring-framework group across 1 directory with 10 updates by @dependabot[bot] in https://github.com/yagipass/verbatime/pull/546
+- build(deps-dev): bump io.projectreactor:reactor-core from 3.9.0 to 3.9.1 by @dependabot[bot] in https://github.com/yagipass/verbatime/pull/550
+- build(deps-dev): bump org.clojure:core.specs.alpha from 0.5.81 to 0.6.152 by @dependabot[bot] in https://github.com/yagipass/verbatime/pull/553
+- build(deps-dev): bump vite from 8.4.4 to 8.4.5 in /docs by @dependabot[bot] in https://github.com/yagipass/verbatime/pull/541
+- build(deps): bump org.apache.maven.plugins:maven-source-plugin from 3.4.0 to 3.5.0 by @dependabot[bot] in https://github.com/yagipass/verbatime/pull/551
+- build(deps): bump glob from 14.0.6 to 14.0.9 in /docs by @dependabot[bot] in https://github.com/yagipass/verbatime/pull/555
+
 ## [v0.8.4](https://github.com/yagipass/verbatime/compare/v0.8.3...v0.8.4) - 2026-12-24
 
 ### CLI
